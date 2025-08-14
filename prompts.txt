@@ -1,0 +1,31 @@
+Basic game‐level stats
+
+“How many games did the SU Women’s Lacrosse team play this season?”
+
+“What was the team’s average goals scored per game?”
+
+Player-level performance
+
+“Which player had the highest goals-per-shot ratio?”
+
+“Who recorded the most ground balls and caused turnovers?”
+
+Improvement and comparison
+
+“Between the first and second halves of the season, which player improved their scoring rate the most, and by how much?”
+
+“How did team defense (saves + caused turnovers) change between reporting periods?”
+
+Actionable coaching insights
+
+“As a coach aiming for two more wins next year, should I focus on offense or defense, and which single player should be my focus to be a game-changer?”
+
+Distribution and outliers
+
+“Show me the distribution of goals per game and identify any outlier performances.”
+
+Visual outputs
+
+“Generate a histogram of saves per game.”
+
+“Produce a scatterplot of shots vs. goals with a best‐fit line.”
